@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Mask Detection Web App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- โหลด TensorFlow.js และ Teachable Machine -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+  
+  <!-- Link CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h2>Mask Detection</h2>
+    <div class="url-container">
+      <div>Model URL</div>
+      <input type="text" id="modelUrl" placeholder="https://teachablemachine.withgoogle.com/models/YOUR_MODEL_ID/" 
+             value="https://teachablemachine.withgoogle.com/models/7qGwulcmD/">
+      <button onclick="loadModel()">Load Model</button>
+    </div>
+    <div id="webcam-container"></div>
+    <div id="result">Loading model...</div>
+    <div id="predictions"></div>
+  </div>
+
+  <!-- Link JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
